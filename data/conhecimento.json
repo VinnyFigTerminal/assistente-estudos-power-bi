@@ -1,0 +1,50 @@
+[
+  {
+    "id": "power-query",
+    "termos": [
+      "power query",
+      "transformar dados",
+      "limpeza de dados",
+      "obter dados"
+    ],
+    "resposta": "Power Query prepara e transforma dados antes da análise. Ele ajuda a conectar fontes, corrigir tipos e limpar tabelas.",
+    "proximo_passo": "Abra o Editor do Power Query e confira tipos e valores nulos.",
+    "fonte": "https://learn.microsoft.com/power-query/"
+  },
+  {
+    "id": "modelagem",
+    "termos": [
+      "modelagem",
+      "relacionamento",
+      "tabela fato",
+      "dimensão"
+    ],
+    "resposta": "Modelagem organiza tabelas e relacionamentos para que filtros e medidas produzam resultados coerentes.",
+    "proximo_passo": "Identifique a granularidade da tabela fato e as chaves das dimensões.",
+    "fonte": "https://learn.microsoft.com/power-bi/transform-model/"
+  },
+  {
+    "id": "dax",
+    "termos": [
+      "dax",
+      "medida",
+      "calculo",
+      "contexto de filtro"
+    ],
+    "resposta": "DAX é a linguagem de fórmulas usada para criar cálculos no modelo, como medidas que respondem aos filtros do relatório.",
+    "proximo_passo": "Crie uma medida simples de soma e observe como ela muda ao filtrar uma categoria.",
+    "fonte": "https://learn.microsoft.com/dax/dax-overview"
+  },
+  {
+    "id": "visualizacao",
+    "termos": [
+      "grafico",
+      "visual",
+      "dashboard",
+      "relatorio"
+    ],
+    "resposta": "Visuais apresentam dados para responder perguntas. Relatórios podem reunir páginas e interações; a escolha do gráfico depende da comparação desejada.",
+    "proximo_passo": "Escreva a pergunta de negócio antes de escolher o visual.",
+    "fonte": "https://learn.microsoft.com/power-bi/create-reports/"
+  }
+]
